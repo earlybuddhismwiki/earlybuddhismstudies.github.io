@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project Guide — Early Buddhism Studies</title>
+<meta name="description" content="The purpose, scope, research method and study resources of Early Buddhism Studies: a guide to exploring the early Buddhist discourses.">
+<link rel="stylesheet" href="/assets/style.css?v=editorial-3">
+<style>
+/* Project guide uses the shared editorial design tokens. */
+.guide-page{--paper:var(--ebs-paper);--ink:var(--ebs-ink);--muted:var(--ebs-muted);--ochre:var(--ebs-ochre);--line:var(--ebs-line);--soft:var(--ebs-soft);--accent:var(--ebs-accent);--surface:var(--ebs-paper);--heading:var(--ebs-heading);background:var(--paper);color:var(--ink)}
+.guide-page>header{background:#faf4e9;color:var(--ochre);border-bottom:1px solid var(--line)}
+.guide-page>header>nav{border-left-color:var(--accent)}
+.guide-page>header>nav>a:hover{color:#704323;text-decoration:none!important;background:#f1e1c9;border-radius:3px}
+.guide-shell{max-width:1040px;margin:0 auto;padding:0 32px 48px;box-sizing:border-box}
+.guide-hero{padding:50px 0 30px;border-bottom:1px solid var(--line)}
+.guide-hero h1{margin:12px 0 16px;color:var(--heading)}
+.guide-hero .lead{max-width:75ch;font-size:20px;line-height:1.65;color:var(--muted);margin:0 0 18px}
+.guide-meta{font:14px/1.75 system-ui,sans-serif;color:var(--muted)}
+.guide-label{font:600 13px/1.5 system-ui,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:var(--ochre)}
+.guide-nav{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 0;padding:14px 16px;border-left:3px solid var(--accent);background:#faf4e9;font:15px/1.55 system-ui,sans-serif;border-radius:0 5px 5px 0}
+.guide-content{max-width:850px;margin:0 auto;font-size:17px;line-height:1.8}
+.guide-section{padding:28px 0 8px;border-bottom:1px solid var(--line);scroll-margin-top:16px}
+.guide-section:last-child{border-bottom:0}
+.guide-section h2{margin:0 0 14px;color:var(--heading)}
+.guide-section h3{margin:0 0 7px;font-size:22px;color:#5a4536}
+.guide-section p{margin:0 0 16px}
+.guide-section ul,.guide-section ol{padding-left:24px;margin:0 0 16px}
+.guide-section li{margin:7px 0}
+.guide-scope{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0}
+.guide-panel{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:7px;padding:20px 22px}
+.guide-panel ul{margin-bottom:0}
+.guide-example,.guide-note{border-left:3px solid #b18b57;background:#f8f0e2;padding:18px 22px;border-radius:0 6px 6px 0;margin:18px 0}
+.guide-example p:last-child,.guide-note p:last-child{margin:0}
+.guide-note{padding:20px 22px}
+.guide-shell a{text-decoration:none;color:var(--ochre);text-underline-offset:0}
+.guide-shell a:focus-visible,.guide-page>header a:focus-visible{outline:2px solid var(--ochre);outline-offset:3px}
+/* Readable inline links: a subtle dotted baseline without a filled badge. */
+.guide-shell a.guide-inline{font-weight:500;background:none;border:0;padding:0;text-decoration:underline dotted var(--ebs-link-dots,#b18b57);text-decoration-thickness:1px;text-underline-offset:3px}
+.guide-shell a.guide-inline:hover{background:none;color:#704323;text-decoration-color:var(--ochre)}
+.guide-inline .guide-chevron{display:inline;font-size:.84em;line-height:1;white-space:nowrap;font-weight:400}
+.guide-chevron{flex:none;font:400 20px/1 Georgia,serif;color:#956a3b}
+.guide-nav a{display:inline-flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 11px;min-height:24px;border-radius:4px;border:1px solid #e9dcc9;background:#f9f1e4;font-weight:550;line-height:1.4}
+.guide-nav a:hover,.guide-map a:hover{background:#f1e1c9;border-color:#d2b68f;color:#704323}
+.guide-map{list-style:none;padding:0!important;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.guide-map li{margin:0;min-width:0}
+.guide-map a{display:flex;flex-direction:column;height:100%;box-sizing:border-box;padding:15px 17px;border:1px solid #e7d9c6;background:#fbf5eb;border-radius:6px}
+.guide-map-title{display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:600;font-size:17px}
+.guide-map-desc{display:block;line-height:1.55;margin-top:5px;font-size:16px;color:var(--muted)}
+.guide-footer{margin-top:32px}
+@media(max-width:680px){.guide-shell{padding:0 18px 28px}.guide-hero{padding:30px 0 22px}.guide-hero .lead{font-size:18px}.guide-scope,.guide-map{grid-template-columns:1fr}.guide-nav{gap:6px;padding:12px}.guide-panel,.guide-example,.guide-note{padding:15px 17px}}
+</style>
+</head>
+<body class="guide-page">
+<header>EARLY BUDDHISM STUDIES</header>
+<div class="guide-shell">
+<section class="guide-hero" aria-labelledby="guide-title">
+<div class="guide-label">About the project · How to use the site</div>
+<h1 id="guide-title">Project Guide</h1>
+<p class="lead">Early Buddhism Studies (EBS) is an ongoing, AI-developed study project dedicated to exploring the Buddha’s teaching through the early Buddhist texts. It brings textual research, comparative study and Pāli language learning together, with the aim of making the early discourses easier to investigate and understand for oneself.</p>
+<p class="guide-meta">A living description of the project · Last updated: 12 December 2026 · <a class="guide-inline" href="/about.html">About the founder &amp; contact</a></p>
+<nav class="guide-nav" aria-label="On this page">
+<a href="#purpose"><span>Purpose</span><span class="guide-chevron" aria-hidden="true">›</span></a><a href="#scope"><span>Scope</span><span class="guide-chevron" aria-hidden="true">›</span></a><a href="#concepts"><span>Pāli Concept Studies</span><span class="guide-chevron" aria-hidden="true">›</span></a><a href="#texts"><span>Early Buddhist Text Studies</span><span class="guide-chevron" aria-hidden="true">›</span></a><a href="#synthesis"><span>The Dhamma Path</span><span class="guide-chevron" aria-hidden="true">›</span></a><a href="#language"><span>Pāli Language Studies</span><span class="guide-chevron" aria-hidden="true">›</span></a><a href="#method"><span>Research method</span><span class="guide-chevron" aria-hidden="true">›</span></a><a href="#navigation"><span>Where to start</span><span class="guide-chevron" aria-hidden="true">›</span></a><a href="#ai"><span>AI &amp; project status</span><span class="guide-chevron" aria-hidden="true">›</span></a>
+</nav>
+</section>
+<div class="guide-content">
+<section class="guide-section" id="purpose">
+<h2>Purpose and approach</h2>
+<p>EBS began as a personal endeavour to deepen understanding of the Dhamma through sustained engagement with its earliest surviving textual witnesses. The aim is not simply to collect explanations of Buddhist terms, but to investigate how the discourses themselves use those terms, how different teachings relate to one another, and what the evidence might tell us about the practice and development of the early Buddhist path.</p>
+<p>The project is available to anyone interested in reading the early discourses, studying Pāli, comparing textual traditions or reflecting on the implications of the texts for their own practice. You do not need to know Pāli to begin: start with the English overviews, then follow the underlying passages and language notes as your interest develops.</p>
+</section>
+<section class="guide-section" id="scope">
+<h2>What the project includes — and what it does not</h2>
+<p>The focus is early Buddhism as approached through early textual evidence, not Buddhism as a whole. The selection of material is guided by historical and textual relevance, rather than by membership in a particular modern Buddhist tradition.</p>
+<div class="guide-scope">
+<div class="guide-panel"><h3>Within scope</h3><ul>
+<li>The early discourses preserved in the Pāli Nikāyas, including selected early material from the Khuddaka Nikāya.</li>
+<li>The Chinese Āgamas and other early witnesses preserved in Sanskrit, Tibetan, Gāndhārī and related collections, including relevant texts without a known Pāli parallel.</li>
+<li>Relevant early discourse material preserved in the Vinaya, where it helps illuminate the teaching or its context.</li>
+<li>Philology, textual comparison, and relevant modern research that helps clarify the sources, their language or transmission.</li>
+</ul></div>
+<div class="guide-panel"><h3>Outside the primary scope</h3><ul>
+<li>Later doctrinal systems, such as Abhidhamma or Abhidharma, the commentaries and the Visuddhimagga, as authorities for interpreting the early teachings.</li>
+<li>Later Mahāyāna and Vajrayāna doctrinal literature, or the presentation of any modern Buddhist school’s system of practice.</li>
+<li>Modern meditation manuals, secular mindfulness and psychological frameworks as substitutes for the textual evidence.</li>
+<li>An exhaustive history of Buddhism, a complete translation of the canon, or a general-purpose dictionary of all Pāli literature.</li>
+</ul></div>
+</div>
+<p>This boundary is methodological, not a judgement about the value of later traditions. Later material may be identified as a historical contrast when it is relevant and can be accurately sourced; it is not used to settle what an early discourse means. Nor is every passage accepted as equally early simply because it belongs to a canonical collection. Coverage and questions of dating are addressed case by case.</p>
+<p>See the <a class="guide-inline" href="/early-buddhist-texts.html">Early Buddhist Text Studies</a> directory for the collections included and their present coverage.</p>
+</section>
+<section class="guide-section" id="concepts">
+<div class="guide-label">Concept-led research · One of two central approaches</div>
+<h2>Pāli Concept Studies</h2>
+<p><a class="guide-inline" href="/concepts.html">Pāli Concept Studies</a> is one of two equally central approaches to the Dhamma. Rather than beginning with a fixed definition supplied by a dictionary or a later doctrinal system, each study investigates a concept through its actual use in the early sources. It asks what a term means in different contexts, what its recurring formulations reveal, and how its meanings and functions relate to other aspects of the teaching.</p>
+<h3>How to use a concept study</h3>
+<ol>
+<li><strong>Find a term.</strong> Open the concept index and search for a Pāli term or use the alphabetical filter. Each concept is linked to its own study.</li>
+<li><strong>Read the concept article.</strong> Begin with the contextual explanation and principal findings. Each concept landing page begins with a readable, source-cited article, with local contents and related concepts on the left and a visible research panel on the right. The understated warm design uses soft edges and clear textual hierarchy. This visual language is shared across EBS, while research registers and language tools retain layouts suited to their own tasks. The original study, detailed synthesis and evidence records remain available through the research links and disclosure. Term-specific articles can share an underlying comparative register without treating it as a new independent survey.</li>
+<li><strong>Trace occurrences through the collections.</strong> Use the research panel beside the article (above it on narrow screens) to open the full register, the detailed synthesis, or relevant collection-specific pages for DN, MN, SN, AN, KN, the Āgamas and other early witnesses where available. Counts describe register entries, not independent textual witnesses; related comparisons may overlap.</li>
+<li><strong>Inspect the evidence.</strong> Examine references, source-language quotations where supplied, translations, the discourse context and comparisons with parallel versions. Follow the links to read the complete source rather than relying on an isolated passage.</li>
+<li><strong>Evaluate the findings.</strong> Return to the synthesis after reading the evidence. Consider variation, counterexamples and limits to the current coverage; follow related concepts when helpful.</li>
+</ol>
+<div class="guide-example">
+<h3>Try a concept</h3>
+<p><a class="guide-inline" href="/study/anupubbikatha/index.html">Anupubbikathā</a> is the editorial reference for the concept article layout: read the accessible, source-linked article or use its research panel to open its full revised synthesis, its <a class="guide-inline" href="/study/anupubbikatha/contents.html">complete contents</a>, its separate <a class="guide-inline" href="/study/anupubbikatha/an.html">Aṅguttara Nikāya register</a> or the comparative sections. <a class="guide-inline" href="/study/anussati/index.html">Anussati</a> illustrates a more compact study in which the overview, register and findings are gathered on one page.</p>
+<p>A register is a research aid, not necessarily a complete concordance. The number of entries and the maturity of the review vary across concepts; absence from a register is not proof that a word is absent from the early texts.</p>
+</div>
+<p><a class="guide-inline" href="/concepts.html">Explore the concept index</a> · <a class="guide-inline" href="/study/source-context-audit.html">Read about source-context review</a></p>
+</section>
+<section class="guide-section" id="texts">
+<div class="guide-label">Discourse-led research · One of two central approaches</div>
+<h2>Early Buddhist Text Studies</h2>
+<p><a class="guide-inline" href="/early-buddhist-texts.html">Early Buddhist Text Studies</a> houses Sutta Studies, the equally central approach that begins with a complete discourse rather than an individual term. Concept studies move from terms to discourses; sutta studies move from discourses to their concepts and to other related discourses. The two approaches should link to one another. Its purpose is to make the textual structures, settings, formulations and relationships intelligible through source-linked analysis. It is not intended to replicate SuttaCentral’s complete text and translation library.</p>
+<div class="guide-scope">
+<div class="guide-panel"><h3><a class="guide-inline" href="/texts/sutta-studies.html">Sutta Studies</a></h3><p>Individual, selective studies with overview, original wording, contextual analysis, parallels and cross-links. The first in-depth page is <a class="guide-inline" href="/texts/an5.57.html">AN 5.57</a>, with <a class="guide-inline" href="/texts/mn135.html">MN 135</a> as its companion on the inheritance of deeds. The earlier DN and MN introductory registers remain accessible.</p></div>
+<div class="guide-panel"><h3><a class="guide-inline" href="/texts/comparative-studies.html">Comparative Studies</a></h3><p>Existing and future comparisons of textual witnesses, with agreement, variation, scope of review and uncertainty clearly distinguished.</p></div>
+<div class="guide-panel"><h3><a class="guide-inline" href="/pali/pericopes/">Pericopes &amp; Formulas</a></h3><p>Recurring textual passages are already studied in the Pāli Language Studies area. Both areas link to the same pages; word analysis, translations and vocabulary practice are not duplicated.</p></div>
+<div class="guide-panel"><h3><a class="guide-inline" href="/texts/connections.html">Textual Connections</a></h3><p>Trace shared formulations and complementary teachings between different discourses. A thematic or formula connection is labelled separately from a parallel recension.</p></div>
+<div class="guide-panel"><h3><a class="guide-inline" href="/texts/library.html">Text Library</a></h3><p>A directory of early textual collections, local studies and external source editions, not an attempt to republish the canon.</p></div>
+</div>
+<p>One canonical EBS study page per selected discourse provides a shared point of reference for language, concept and thematic research. Studies grow alongside the project’s investigations. In the longer term, appropriately licensed corpus data may support internal searching, concordance and cross-references; publication remains selective and every reproduced text or translation must have a clear source and appropriate licence. For complete reading and collection-level search, continue to use <a class="guide-inline" href="https://suttacentral.net/">SuttaCentral</a>.</p>
+</section>
+<section class="guide-section" id="synthesis">
+<div class="guide-label">The shared, emerging synthesis</div>
+<h2>The Dhamma Path</h2>
+<p><a class="guide-inline" href="/texts/dhamma-path.html">The Dhamma Path</a> integrates the findings of both central study approaches into an evolving, source-linked map of Dhamma practice, from initial inquiry to liberation. As new discourse studies, concept investigations and research findings are added, they can illuminate, refine or challenge the emerging picture.</p>
+<p>This synthesis is a provisional editorial reconstruction, not a canonical sequence, a complete account of the path or a claim that everyone must progress in exactly the same order. Its links allow readers to return to the underlying studies and their textual evidence.</p>
+</section>
+<section class="guide-section" id="language">
+<div class="guide-label">An integrated part of the project</div>
+<h2>Pāli Language Studies</h2>
+<p>Language learning is not a separate undertaking added to the research: it supports the ability to investigate the texts directly. Studying vocabulary, grammar and familiar formulations can help readers see the choices that translations necessarily make and examine the wording behind a proposed interpretation.</p>
+<ul>
+<li><a class="guide-inline" href="/pali/alphabet.html"><strong>Alphabet &amp; pronunciation</strong></a> — a starting point for reading Pāli in Roman script, including diacritics and pronunciation conventions.</li>
+<li><a class="guide-inline" href="/pali/vocabulary/"><strong>Vocabulary flashcards</strong></a> — practise high-frequency headwords from the four main Nikāyas.</li>
+<li><a class="guide-inline" href="/pali/inflections/"><strong>Inflection practice</strong></a> — develop familiarity with forms of words, declensions and conjugations.</li>
+<li><a class="guide-inline" href="/pali/pericopes/"><strong>Pāli Pericopes</strong></a> — study recurring passages, arranged by theme or estimated frequency, with original Pāli, translations and contextual vocabulary analysis. This connects language practice to formulations encountered repeatedly in the discourses.</li>
+<li><a class="guide-inline" href="/dhammapada.html"><strong>Dhammapada</strong></a> — study individual verses, their vocabulary, grammar and translations, or practise memorising them. Comparative verse research is also in progress.</li>
+</ul>
+<p>Across EBS, Pāli words should normally provide a hover, keyboard-focus or tap explanation of their meaning, lemma, grammatical form and relevant concept study when available. Context-specific annotations take precedence; other words use the shared lookup, adapted from our licensed vocabulary and inflection data. Possible readings are labelled as such, and a missing local analysis links to the Digital Pāḷi Dictionary instead of inventing a meaning or parsing. Exceptions are intentional where interaction would conflict with navigation, flashcards, exercises, or specialist reading tools. Authors should mark Pāli passages with <code>lang="pi"</code> and mark individual Pāli terms explicitly where their spelling may be confused with another language. The automatic prose lookup is necessarily selective and improves as the site’s annotations grow.</p>
+</section>
+<section class="guide-section" id="method">
+<h2>How the research is conducted</h2>
+<p>The project seeks to explain the early texts in light of other early texts. When assessing a concept or hypothesis, the intention is to:</p>
+<ul>
+<li>Collect relevant occurrences, including variations in wording and contexts that might challenge a proposed interpretation.</li>
+<li>Read the passage in the context of the complete discourse, identifying speakers, questions, quotations, objections and the outcome of the exchange. An occurrence in a discourse does not necessarily represent a teaching it affirms.</li>
+<li>Compare available parallels independently, preserving meaningful differences. Agreement strengthens some comparative observations, but does not by itself prove historical priority, independence or authenticity.</li>
+<li>Distinguish direct textual evidence, translation and philological analysis from a tentative interpretation or a historical reconstruction. Make the basis of a conclusion traceable to the sources.</li>
+<li>Test hypotheses against counterevidence and revise findings when warranted; identify material that is unverified, inaccessible, selectively reviewed or still to be studied.</li>
+</ul>
+<p><a class="guide-inline" href="/research.html">Research Findings</a> brings together the project’s working theses, supporting passages, constraints and assessments. These are interpretations under investigation, not a definitive reconstruction of the Buddha’s teaching. The <a class="guide-inline" href="/study/source-context-audit.html">source-context audit</a> records the scope of particular reviews and distinguishes full-discourse readings from screening and excerpt checks.</p>
+<p>EBS aims to complement, rather than duplicate, established resources. For example, <a class="guide-inline" href="https://suttacentral.net/">SuttaCentral</a> provides primary texts, translations and parallel information, while the <a class="guide-inline" href="https://digitalpalidictionary.github.io/">Digital Pāḷi Dictionary</a> is a valuable linguistic resource. Links and attributions enable readers to consult the underlying material; the project's distinctive aim is to connect concept-led and discourse-led investigation, critical comparison, language learning and an evolving synthesis of the path.</p>
+</section>
+<section class="guide-section" id="discourse-window"><h2>Each discourse as a window into the Dhamma</h2><p>Each discourse offers a distinct vantage point from which to explore the Dhamma. Related discourses provide a wider context, illuminating aspects of the teaching that may remain implicit in the focal discourse. These connections may reinforce, clarify, qualify or challenge an interpretation.</p><p>The aim is to develop an increasingly coherent understanding of the early Buddhist teachings through their interrelationships while preserving the distinctive perspective of each discourse. Explain what each connection contributes rather than merely listing references.</p></section><section class="guide-section" id="analytical-figures"><h2>Analytical figures</h2><p>Analytical figures use a restrained shared visual language: small outlined nodes, thin directional connectors, muted saffron accents, English labels and italic serif Pāli. Use geometry appropriate to the relationship (horizontal, vertical, circular, branching or reciprocal), not a fixed layout. Avoid large cards, shadows and decorative color. Preserve accessible HTML labels and contextual Pāli lookup; cite sources and distinguish interpretive models from canonical sequences. </p></section><section class="guide-section" id="navigation">
+<h2>Where to start and how to navigate</h2>
+<p>The <a class="guide-inline" href="/">home page</a> gives equal prominence to Pāli Concept Studies and Sutta Studies as two complementary ways of investigating the Dhamma, followed immediately by their emerging synthesis, The Dhamma Path. Pāli Language Studies, thematic studies, research findings and supporting textual resources remain directly accessible. Use <a class="guide-inline" href="/search.html">site search</a> to find concept titles and English meanings, available sutta guides and referenced texts, recurring passages and vocabulary headwords. The search does not replace a complete canonical text search. Longer concept studies retain their local contents and research registers.</p>
+<ul class="guide-map">
+<li><a href="/concepts.html"><span class="guide-map-title"><span>Pāli Concept Studies</span><span class="guide-chevron" aria-hidden="true">›</span></span><span class="guide-map-desc">Investigate a particular term, read its synthesis and trace the evidence across the collections.</span></a></li>
+<li><a href="/texts/sutta-studies.html"><span class="guide-map-title"><span>Sutta Studies</span><span class="guide-chevron" aria-hidden="true">›</span></span><span class="guide-map-desc">Begin with a discourse and explore its concepts, parallels and related teachings.</span></a></li>
+<li><a href="/texts/dhamma-path.html"><span class="guide-map-title"><span>The Dhamma Path</span><span class="guide-chevron" aria-hidden="true">›</span></span><span class="guide-map-desc">Explore the emerging synthesis of the two study approaches, grounded in their textual evidence.</span></a></li>
+<li><a href="/pali/index.html"><span class="guide-map-title"><span>Pāli Language Studies</span><span class="guide-chevron" aria-hidden="true">›</span></span><span class="guide-map-desc">Learn Pāli progressively or study recurring passages in the original language.</span></a></li>
+<li><a href="/early-buddhist-texts.html"><span class="guide-map-title"><span>Early Buddhist Text Studies</span><span class="guide-chevron" aria-hidden="true">›</span></span><span class="guide-map-desc">Study selected discourses, textual comparisons, recurrent formulas and connections; browse source collections.</span></a></li>
+<li><a href="/research.html"><span class="guide-map-title"><span>Research Findings</span><span class="guide-chevron" aria-hidden="true">›</span></span><span class="guide-map-desc">Examine the project’s hypotheses, qualifications and evolving conclusions.</span></a></li>
+<li><a href="/thematic-studies.html"><span class="guide-map-title"><span>Thematic Studies</span><span class="guide-chevron" aria-hidden="true">›</span></span><span class="guide-map-desc">Explore broader subjects across the discourses: lay life, women, disputed views and frequently asked questions. The Buddha’s World is a complementary textual atlas within this area.</span></a></li>
+<li><a href="/dhammapada.html"><span class="guide-map-title"><span>Dhammapada</span><span class="guide-chevron" aria-hidden="true">›</span></span><span class="guide-map-desc">Read, analyse and memorise verses; access this through Pāli Language Studies or Early Buddhist Text Studies.</span></a></li>
+
+
+
+
+</ul>
+</section>
+<section class="guide-section" id="ai">
+<h2>An AI-developed, ongoing project</h2>
+<div class="guide-note"><p>Early Buddhism Studies is developed with artificial intelligence, guided by the founder’s questions, interests and research hypotheses. AI contributes to the website itself, its textual investigations, comparisons, language annotations and written syntheses.</p><p>AI can misread context, overlook relevant texts, mistranslate passages or generate incorrect references and interpretations. Much of the material has not been independently reviewed by a qualified human specialist. EBS is therefore neither a peer-reviewed scholarly edition nor an authoritative teaching resource. Readers are encouraged to verify references and consult the original texts.</p></div>
+<p>The project will grow gradually, prioritising the depth and reliability of both the concept studies and the sutta studies, expanding comparative coverage and connecting language learning more closely to the textual evidence. Studies are at different stages of development. Earlier conclusions may be corrected or withdrawn, and new research questions may change the way material is organised. This guide will be revised as the project’s scope, method and navigational structure evolve.</p>
+<p>If you notice an error, have a question or would like to offer feedback, please use the contact details on the <a class="guide-inline" href="/about.html">About page</a>.</p>
+</section>
+</div>
+<footer class="home-footer guide-footer"><p><a class="guide-inline" href="/">Home</a> &nbsp; · &nbsp; <a class="guide-inline" href="/about.html">About Early Buddhism Studies</a></p>EARLY BUDDHISM STUDIES &nbsp; · &nbsp; TEXTUAL STUDY AND RESEARCH</footer>
+</div>
+<script src="/assets/site-breadcrumb.js?v=3"></script>
+<script defer src="/assets/site-navigation.js?v=4"></script></body>
+</html>
